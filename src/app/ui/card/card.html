@@ -1,0 +1,21 @@
+<div class="card shadow-sm" style="width: 22rem;">
+    <img src="{{ productdata.image}}"
+         class="card-img-top"
+         alt="Nike Air Max">    
+
+    <div class="card-body">
+        <h5 class="card-title">{{ productdata.title }}</h5>
+
+        <p class="card-text text-muted">
+            {{ productdata.description }}
+        </p>
+
+        <h4 class="text-danger">₹{{ productdata.price}}</h4>
+
+        <a [routerLink]="['/product-page', productdata.id]">
+            <button class="btn btn-warning w-100">
+                View Details
+            </button>
+        </a>
+    </div>
+</div>
