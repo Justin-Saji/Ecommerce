@@ -1,52 +1,113 @@
-<div class="container text-center">
-  <div class="row">
-    <div class="col">
-      <img src="{{singleproduct.image}}" class="img-fluid" alt="Responsive image">
-    </div>
-    <div class="col">
-      <div class="product-container">
-    <div class="product-details">
+<div class="container my-5">
 
-        <h1>{{singleproduct.title}}</h1>
+    <div class="row align-items-center g-5">
 
-        <p class="category">{{singleproduct.category}}</p>
+        <!-- Product Image -->
 
-        <h2 class="price">₹{{singleproduct.price}}</h2>
+        <div class="col-lg-6">
 
-        <p class="description">
-            {{singleproduct.description}}
-        </p>
+            <div class="image-card">
 
-        <div class="product-info">
-            <p><strong>Brand:</strong> Nike</p>
-            <p><strong>Color:</strong> White & Red</p>
-            <p><strong>Availability:</strong> In Stock</p>
+                <img
+                    [src]="singleproduct.thumbnail"
+                    class="img-fluid"
+                    alt="{{singleproduct.title}}">
+
+            </div>
+
         </div>
 
-        <div class="size-section">
-            <label>Select Size:</label>
-            <select>
-                <option>6</option>
-                <option>7</option>
-                <option>8</option>
-                <option>9</option>
-                <option>10</option>
-            </select>
-        </div>
+        <!-- Product Details -->
 
-        <div class="buttons">
-            <button class="btn btn-warning">
-                Add to Cart
-            </button>
+        <div class="col-lg-6">
 
-            <button class="btn btn-success">
-                Buy Now
-            </button>
+            <div class="product-details">
+
+                <span class="badge bg-primary mb-3">
+
+                    {{singleproduct.category}}
+
+                </span>
+
+                <h1>
+
+                    {{singleproduct.title}}
+
+                </h1>
+
+                <div class="rating">
+
+                    ⭐ {{singleproduct.rating}} / 5
+
+                </div>
+
+                <h2 class="price">
+
+                    ₹{{singleproduct.price}}
+
+                </h2>
+
+                <p class="description">
+
+                    {{singleproduct.description}}
+
+                </p>
+
+                <div class="product-info">
+
+                    <p>
+
+                        <strong>Brand :</strong>
+
+                        {{singleproduct.brand}}
+
+                    </p>
+
+                    <p>
+
+                        <strong>Stock :</strong>
+
+                        {{singleproduct.stock}} Available
+
+                    </p>
+
+                    <p>
+
+                        <strong>Warranty :</strong>
+
+                        1 Year Official Warranty
+
+                    </p>
+
+                    <p>
+
+                        <strong>Delivery :</strong>
+
+                        Free Delivery Across India
+
+                    </p>
+
+                </div>
+
+                <div class="buttons">
+
+                    <button class="btn cart-btn">
+
+                        🛒 Add to Cart
+
+                    </button>
+
+                    <button class="btn buy-btn">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
         </div>
 
     </div>
-
-</div>
-    </div>
-  </div>
 </div>

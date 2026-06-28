@@ -1,151 +1,236 @@
-/* Reset */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+/* ===========================
+   PAGE
+=========================== */
 
-/* Main Section */
 .container{
+
     margin-top:60px;
+
     margin-bottom:60px;
+
 }
 
-/* Row Alignment */
-.row{
-    align-items:center;
+/* ===========================
+   IMAGE
+=========================== */
+
+.image-card{
+
+    background:#f8f9fc;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
 }
 
-/* Product Image */
-.col img{
+.image-card img{
+
     width:100%;
-    max-width:500px;
-    height:600px;
-    object-fit:cover;
-    border-radius:15px;
-    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+    max-width:450px;
+
+    height:450px;
+
+    object-fit:contain;
+
 }
 
-/* Product Details */
+/* ===========================
+   DETAILS
+=========================== */
+
 .product-details{
-    text-align:left;
-    padding:20px 40px;
+
+    padding:10px;
+
 }
 
 .product-details h1{
-    font-size:3rem;
+
+    font-size:42px;
+
     font-weight:700;
-    margin-bottom:20px;
+
+    margin:15px 0;
+
     color:#222;
+
 }
 
-.category{
-    color:#777;
-    font-size:1.1rem;
-    margin-bottom:20px;
+/* ===========================
+   RATING
+=========================== */
+
+.rating{
+
+    color:#ff9800;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
 }
+
+/* ===========================
+   PRICE
+=========================== */
 
 .price{
-    color:#e63946;
-    font-size:2.5rem;
-    font-weight:bold;
-    margin-bottom:25px;
+
+    color:#0d6efd;
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
 }
+
+/* ===========================
+   DESCRIPTION
+=========================== */
 
 .description{
-    color:#555;
-    line-height:1.9;
-    font-size:1.05rem;
-    margin-bottom:30px;
+
+    color:#666;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+    margin-bottom:25px;
+
 }
 
-/* Product Info */
+/* ===========================
+   INFO
+=========================== */
+
 .product-info{
-    margin-bottom:25px;
+
+    background:#f8f9fc;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
 }
 
 .product-info p{
+
     margin-bottom:12px;
-    font-size:1.05rem;
+
+    font-size:16px;
+
 }
 
-/* Size Section */
-.size-section{
-    margin:30px 0;
-}
+/* ===========================
+   BUTTONS
+=========================== */
 
-.size-section label{
-    display:block;
-    font-size:1.1rem;
-    font-weight:600;
-    margin-bottom:10px;
-}
-
-.size-section select{
-    width:140px;
-    padding:10px;
-    border:1px solid #ccc;
-    border-radius:8px;
-    font-size:1rem;
-}
-
-/* Buttons */
 .buttons{
+
     display:flex;
+
     gap:15px;
-    margin-top:25px;
+
 }
 
-.buttons .btn{
-    padding:12px 35px;
-    font-size:1rem;
+.cart-btn{
+
+    flex:1;
+
+    background:#0d6efd;
+
+    color:white;
+
+    border-radius:40px;
+
+    padding:14px;
+
+    font-size:17px;
+
     font-weight:600;
-    border-radius:8px;
+
 }
 
-/* Hover Effects */
-.btn-warning:hover{
-    transform:translateY(-2px);
+.cart-btn:hover{
+
+    background:#084298;
+
+    color:white;
+
 }
 
-.btn-success:hover{
-    transform:translateY(-2px);
+.buy-btn{
+
+    flex:1;
+
+    background:#198754;
+
+    color:white;
+
+    border-radius:40px;
+
+    padding:14px;
+
+    font-size:17px;
+
+    font-weight:600;
+
 }
 
-/* Mobile */
-@media (max-width:768px){
+.buy-btn:hover{
 
-    .container{
-        margin-top:30px;
-    }
+    background:#146c43;
 
-    .col img{
-        height:350px;
-        margin-bottom:20px;
-    }
+    color:white;
 
-    .product-details{
-        padding:15px;
-        text-align:center;
-    }
+}
 
-    .product-details h1{
-        font-size:2rem;
-    }
+/* ===========================
+   MOBILE
+=========================== */
 
-    .price{
-        font-size:2rem;
-    }
+@media(max-width:992px){
 
-    .buttons{
-        flex-direction:column;
-    }
+.image-card img{
 
-    .buttons .btn{
-        width:100%;
-    }
+height:320px;
 
-    .size-section select{
-        width:100%;
-    }
+}
+
+.product-details{
+
+text-align:center;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+.product-details h1{
+
+font-size:32px;
+
+}
+
+.price{
+
+font-size:34px;
+
+}
 }

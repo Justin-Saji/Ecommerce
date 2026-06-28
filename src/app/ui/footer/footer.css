@@ -1,0 +1,153 @@
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    background:#d4bfb9;
+
+    color:#0f0f0f;
+
+    padding:60px 0 20px;
+
+}
+
+/* Logo */
+
+.footer-logo{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+/* Text */
+
+.footer-text{
+
+    color:#1d1e1f;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+/* Headings */
+
+.footer h4{
+
+    margin-bottom:20px;
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+/* Lists */
+
+.footer ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+.footer ul li a{
+
+    color:#080808;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer ul li a:hover{
+
+    color:#ffd54f;
+
+    padding-left:6px;
+
+}
+
+/* Contact */
+
+.footer p{
+
+    margin-bottom:10px;
+
+    color:#0a0a0a;
+
+}
+
+/* Line */
+
+.footer hr{
+
+    border:1px solid rgba(255,255,255,.25);
+
+    margin:30px 0 20px;
+
+}
+
+/* Bottom */
+
+.footer-bottom{
+
+    text-align:center;
+
+}
+
+.footer-bottom p{
+
+    margin:0;
+
+    font-size:15px;
+
+    color:#0a0a0a;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.footer{
+
+text-align:center;
+
+}
+
+.footer-logo{
+
+font-size:30px;
+
+}
+
+.footer h4{
+
+margin-top:20px;
+
+}
+
+.footer ul li a:hover{
+
+padding-left:0;
+
+}
+
+}

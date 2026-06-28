@@ -1,21 +1,54 @@
-<div class="card shadow-sm" style="width: 22rem;">
-    <img src="{{ productdata.image}}"
-         class="card-img-top"
-         alt="Nike Air Max">    
+<div class="card shadow-sm product-card">
+
+    <!-- Product Image -->
+    <div class="image-container">
+        <img
+            [src]="productdata.thumbnail"
+            class="card-img-top"
+            alt="{{productdata.title}}">
+    </div>
 
     <div class="card-body">
-        <h5 class="card-title">{{ productdata.title }}</h5>
 
-        <p class="card-text text-muted">
-            {{ productdata.description }}
+        <!-- Product Title -->
+        <h5 class="card-title">
+            {{productdata.title}}
+        </h5>
+
+        <!-- Description -->
+        <p class="card-text">
+            {{productdata.description}}
         </p>
 
-        <h4 class="text-danger">₹{{ productdata.price}}</h4>
+        <!-- Rating -->
+        <div class="rating mb-3">
 
+            ⭐ {{productdata.rating}}
+
+        </div>
+
+        <!-- Price -->
+        <div class="price-section">
+
+            <span class="price">
+
+                ₹{{productdata.price}}
+
+            </span>
+
+        </div>
+
+        <!-- Button -->
         <a [routerLink]="['/product-page', productdata.id]">
-            <button class="btn btn-warning w-100">
+
+            <button class="details-btn">
+
                 View Details
+
             </button>
+
         </a>
+
     </div>
+
 </div>

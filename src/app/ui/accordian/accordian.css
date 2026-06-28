@@ -1,0 +1,145 @@
+/* ==========================
+   FAQ SECTION
+========================== */
+
+.faq-section{
+
+    padding:70px 0;
+
+    background:#f8f9fc;
+
+}
+
+.faq-header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.faq-header h2{
+
+    font-size:40px;
+
+    font-weight:700;
+
+    color:#222;
+
+}
+
+.faq-header p{
+
+    color:#666;
+
+    margin-top:10px;
+
+    font-size:17px;
+
+}
+
+/* ==========================
+   ACCORDION
+========================== */
+
+.accordion{
+
+    max-width:900px;
+
+    margin:auto;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+.accordion-item{
+
+    border:none;
+
+    margin-bottom:12px;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+.accordion-button{
+
+    background:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    padding:18px;
+
+    color:#222;
+
+    box-shadow:none;
+
+}
+
+.accordion-button:not(.collapsed){
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+.accordion-button:focus{
+
+    box-shadow:none;
+
+}
+
+.accordion-body{
+
+    font-size:16px;
+
+    color:#555;
+
+    line-height:1.8;
+
+    background:white;
+
+    padding:20px;
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+.faq-section{
+
+padding:50px 15px;
+
+}
+
+.faq-header h2{
+
+font-size:30px;
+
+}
+
+.accordion-button{
+
+font-size:16px;
+
+padding:15px;
+
+}
+
+.accordion-body{
+
+font-size:15px;
+
+}
+
+}
